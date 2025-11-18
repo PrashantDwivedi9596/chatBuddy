@@ -1,4 +1,4 @@
-import Image from "next/image";
+import Image from 'next/image'
 
 export default function Home() {
   return (
@@ -17,7 +17,8 @@ export default function Home() {
             Welcome to ChatBuddy
           </h1>
           <p className="max-w-md text-lg leading-8 text-zinc-400">
-            Your AI-powered chatbot with Pinecone integration. Start chatting with AI assistant powered by Gemini.
+            Your AI-powered chatbot with Pinecone integration. Start chatting
+            with AI assistant powered by Gemini.
           </p>
           <a
             href="/chatbot"
@@ -53,5 +54,5 @@ export default function Home() {
         </div>
       </main>
     </div>
-  );
+  )
 }
